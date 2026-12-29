@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 'Apple' is a parent class and 'constructor' and method --> 'display()'
+        class Apple { 
+    constructor(name, price) {
+        this.name = name;
+        this.price = price;
+    }
+
+    display() {
+        document.write("The name of the phone is:"+this.name + "<br>" + "The price of the phone is :"+ this.price +"<br>");
+    }
+}
+// 'iPhone' is a child class of 'Apple'.It will access the properties of the Apple class and their own property also 'camera'
+class iPhone extends Apple { 
+    constructor(name, price, camera) {
+        super(name, price);
+        // here 'super ' keyword  refer the constructor of the parent class.Becouse here child class also have the constructor
+        this.camera = camera;
+    }
+
+    showCamera() {
+        document.write("Camera is:", this.camera);
+    }
+}
+// Creating an object 'mobile'
+const mobile = new iPhone("iPhone 17", 80000, "48MP");
+// first call the method in parent class
+mobile.display();
+// next call the method in child class
+mobile.showCamera();
+    </script>
+</body>
+</html>

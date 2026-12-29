@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polymorphism</title>
+</head>
+<body>
+    <script>
+
+// Parent class
+class Apple {
+    start() {
+        document.write("Apple product is starting<br>");
+    }
+}
+
+// 1st Child class
+class iPhone extends Apple {
+    start() {
+        document.write("iPhone is starting<br>");
+    }
+}
+
+// 2nd Child class
+class MacBook extends Apple {
+    start() {
+        document.write("MacBook is starting<br>");
+    }
+}
+
+// Creating objects for each child class
+const phone = new iPhone();
+const laptop = new MacBook();
+
+// Calling same method
+phone.start();
+laptop.start();
+
+</script>
+</body>
+</html>

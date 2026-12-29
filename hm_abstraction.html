@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Abstraction</title>
+</head>
+<body>
+
+<script>
+
+// Parent class
+class Apple {
+    takePhoto() {
+        console.log("Taking photo...");
+    }
+}
+
+// Child class
+class iPhone extends Apple {
+
+    takePhoto() {
+        this.openCamera();
+        this.capturePhoto();
+
+        document.write("Photo captured successfully!");
+    }
+
+    // Internal methods
+    openCamera() {
+        console.log("Camera opened");
+    }
+
+    capturePhoto() {
+        console.log("Capturing photo");
+    }
+}
+
+// Creating object
+const mobile = new iPhone();
+
+// Calling method
+mobile.takePhoto();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Encapsulation</title>
+</head>
+<body>
+
+<script>
+
+class iPhone {
+
+    // Private property
+    #passcode = 1234;
+
+    // Getter - To access the private property
+    get passcode() {
+        return this.#passcode;
+    }
+
+    // Setter - To change the private property
+    set passcode(newCode) {
+        this.#passcode = newCode;
+    }
+
+}
+
+// Creating object
+const mobile = new iPhone();
+
+// Accessing using getter
+document.write("Old Passcode: " + mobile.passcode + "<br>");
+
+// Changing using setter
+mobile.passcode = 5678;
+
+// Accessing updated passcode
+document.write("New Passcode: " + mobile.passcode);
+
+</script>
+
+</body>
+</html>
